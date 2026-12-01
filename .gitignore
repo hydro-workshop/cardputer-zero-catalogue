@@ -1,0 +1,6 @@
+__pycache__/
+/staging/
+*.pem
+*.key
+*.seed
+/pages/v1/index.json
